@@ -173,3 +173,4 @@ yarg==0.1.9
 yarl==1.22.0
 openpyxl
 reportlab
+pypdfium2
